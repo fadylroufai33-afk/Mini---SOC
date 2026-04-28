@@ -135,5 +135,4 @@ mini-soc/
 
 ## Auteure
 
-**Fadyl Adissa** – Étudiante en cybersécurité – HETIC Paris-Montreuil  
-LinkedIn : [fadyl-adissa](https://linkedin.com/in/fadyl-adissa) · GitHub : [fadyl-adissa](https://github.com/fadyl-adissa)
+**Fadyl Adissa** – Étudiant en cybersécurité – HETIC Paris-Montreuil  
